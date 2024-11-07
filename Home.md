@@ -3,6 +3,8 @@
 ## Welcome to My Website
 This is a brief introduction or welcome message.
 
+[Home](#my-website) | [About](#about-us) | [Services](#our-services)
+
 ![Image description](path-to-image.jpg)
 
 ---
